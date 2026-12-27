@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "betterpainting",
+  "version": "1.0.0",
+  "name": "BetterPainting",
+  "description": "Stawianie obrazow przez pajeczyny.",
+  "authors": ["wypadzikk"],
+  "environment": "client",
+  "entrypoints": { "client": ["pl.wypadzikk.betterpainting.BetterPainting"] },
+  "mixins": ["betterpainting.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
